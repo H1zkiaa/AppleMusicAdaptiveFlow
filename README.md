@@ -2,7 +2,7 @@
 
 Prototype interaktif (single-file HTML) yang mensimulasikan fitur **Adaptive Flow** pada aplikasi Apple Music: antrean lagu yang menyesuaikan diri secara otomatis berdasarkan perilaku dan preferensi pendengar selama satu sesi.
 
-🔗 **Live demo:** https://USERNAME.github.io/AppleMusicAdaptiveFlow/
+🔗 **Live demo:** https://H1zkiaa.github.io/AppleMusicAdaptiveFlow/
 
 > Buka di browser desktop atau HP. Tampilan dirancang dalam frame ala iPhone (393 × 852).
 
